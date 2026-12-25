@@ -178,3 +178,4 @@ This image contains now the necessary libraries to optionally also select Postgr
 * **2025/08/11:** Webtrees 2.2.4
 * **2026/01/15:** Webtrees 2.2.5
 * **2026/04/30:** Webtrees 2.2.6
+* **2026/12/25:** Webtrees 2.2.7
